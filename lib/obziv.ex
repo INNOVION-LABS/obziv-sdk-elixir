@@ -41,7 +41,7 @@ defmodule Obziv do
   Uses Erlang's built-in `:inets`/`:httpc`/`:ssl` and process dictionary trace propagation.
   """
 
-  @version "0.1.1"
+  @version "0.1.2"
   @default_ingest_url "https://ingest.obziv.com"
   @max_buffered_spans 5000
   @default_ignore_paths MapSet.new([

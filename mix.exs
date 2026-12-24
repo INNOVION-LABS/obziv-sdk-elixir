@@ -4,7 +4,7 @@ defmodule Obziv.MixProject do
   def project do
     [
       app: :obziv,
-      version: "0.1.1",
+      version: "0.1.2",
       elixir: "~> 1.15",
       description: "Official zero-dependency Elixir & Phoenix SDK for Obziv observability and distributed tracing",
       package: [
